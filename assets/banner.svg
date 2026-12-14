@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#16202a"/>
+    </pattern>
+    <linearGradient id="s" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#3ddc97" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3ddc97" stop-opacity=".22"/>
+    </linearGradient>
+    <radialGradient id="v" cx=".5" cy=".45" r=".75">
+      <stop offset=".55" stop-color="#0b0f14" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b0f14" stop-opacity=".9"/>
+    </radialGradient>
+    <clipPath id="r"><rect width="1200" height="720" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .scan{animation:scan 6s linear infinite}
+    @keyframes scan{from{transform:translateY(-140px)}to{transform:translateY(720px)}}
+    .node{animation:blink 2.4s ease-in-out infinite}
+    .d1{animation-delay:.4s}.d2{animation-delay:.8s}.d3{animation-delay:1.2s}.d4{animation-delay:1.6s}.d5{animation-delay:2s}
+    @keyframes blink{0%,100%{opacity:.2}50%{opacity:1}}
+    .ring{transform-origin:0 0;animation:ring 3s ease-out infinite}
+    .ring2{animation-delay:1.5s}
+    @keyframes ring{from{transform:scale(.2);opacity:.8}to{transform:scale(2.6);opacity:0}}
+    .log{animation:log 8s ease infinite both}
+    .l2{animation-delay:.9s}.l3{animation-delay:1.8s}
+    @keyframes log{0%{opacity:0;transform:translateX(-10px)}8%,80%{opacity:1;transform:none}90%,100%{opacity:0}}
+    .cur{animation:cur 1s steps(1) infinite}
+    @keyframes cur{50%{fill-opacity:0}}
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="720" fill="#0b0f14"/>
+    <rect width="1200" height="720" fill="url(#g)"/>
+    <rect class="scan" width="1200" height="140" fill="url(#s)"/>
+    <g transform="translate(960 300)" fill="none" stroke="#3ddc97">
+      <circle class="ring" r="80" stroke-opacity=".5"/>
+      <circle class="ring ring2" r="80" stroke-opacity=".5"/>
+    </g>
+    <path d="M860 200L960 300L1080 210M960 300L1110 360M960 300L900 420M960 300L1020 470M960 300L820 320M860 200L820 320L900 420L1020 470L1110 360L1080 210" fill="none" stroke="#3ddc97" stroke-opacity=".22"/>
+    <g fill="#3ddc97">
+      <circle class="node" cx="960" cy="300" r="7"/>
+      <circle class="node d1" cx="860" cy="200" r="4"/>
+      <circle class="node d2" cx="1080" cy="210" r="4"/>
+      <circle class="node d3" cx="1110" cy="360" r="5"/>
+      <circle class="node d4" cx="900" cy="420" r="4"/>
+      <circle class="node d5" cx="1020" cy="470" r="4"/>
+      <circle class="node d2" cx="820" cy="320" r="4"/>
+    </g>
+    <rect width="1200" height="720" fill="url(#v)"/>
+    <text class="mono" x="60" y="150" fill="#5b6b7a" font-size="18">// threat intelligence · offensive security</text>
+    <text class="mono" x="60" y="300" fill="#e6edf3" font-size="76" font-weight="700">Ilhomjon</text>
+    <text class="mono" x="60" y="385" fill="#e6edf3" font-size="76" font-weight="700">Iskandarov</text>
+    <text class="mono" x="60" y="445" fill="#3ddc97" font-size="22">$ pentest · threat-intel · full-stack<tspan class="cur">_</tspan></text>
+    <g class="mono" font-size="17">
+      <text class="log" y="535"><tspan x="60" fill="#3ddc97">[*]</tspan><tspan x="120" fill="#e6edf3">recon</tspan><tspan x="250" fill="#8b98a5">attack surface mapped</tspan></text>
+      <text class="log l2" y="570"><tspan x="60" fill="#f5a524">[+]</tspan><tspan x="120" fill="#e6edf3">exposure</tspan><tspan x="250" fill="#8b98a5">3 findings flagged</tspan></text>
+      <text class="log l3" y="605"><tspan x="60" fill="#3ddc97">[✓]</tspan><tspan x="120" fill="#e6edf3">report</tspan><tspan x="250" fill="#8b98a5">delivered</tspan></text>
+    </g>
+    <text class="mono" x="60" y="680" fill="#3a4754" font-size="15">github.com/ilhomjon-iskandarov</text>
+    <text class="mono" x="1140" y="680" fill="#3a4754" font-size="15" text-anchor="end">csec-webcoder.uz</text>
+  </g>
+</svg>
