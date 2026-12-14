@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/analyst-profile.svg" width="100%" alt="Ilhomjon Iskandarov — Threat Intelligence, Penetration Testing, Full-stack Development">
+  <img src="./assets/banner.svg" width="100%" alt="Ilhomjon Iskandarov — Threat Intelligence, Penetration Testing, Full-stack Development">
 </p>
 
 I track threats, break web applications and build the tools in between.
